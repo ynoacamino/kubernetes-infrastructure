@@ -31,13 +31,6 @@ spec:
           volumeMounts:
             - name: postgres-data
               mountPath: /var/lib/postgresql/data
-          resources:
-            requests:
-              cpu: 10m
-              memory: 40Mi
-            limits:
-              cpu: 15m
-              memory: 64Mi
       volumes:
         - name: postgres-data
           persistentVolumeClaim:

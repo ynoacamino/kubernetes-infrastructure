@@ -9,6 +9,7 @@ metadata:
     traefik.ingress.kubernetes.io/redirect-entry-point: https
 
 spec:
+  ingressClassName: traefik
   tls:
     - hosts:
         - ente.ynoacamino.tech

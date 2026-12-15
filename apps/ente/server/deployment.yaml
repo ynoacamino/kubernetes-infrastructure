@@ -23,7 +23,7 @@ spec:
 
       containers:
         - name: server-ente
-          image: ghcr.io/ente/server
+          image: ghcr.io/ente/server:c2e571c599222ef6f8349dcc638bf23e0d885e21
           env:
             - name: ENTE_CREDENTIALS_FILE
               value: "/credentials.yaml"
@@ -39,13 +39,6 @@ spec:
               mountPath: /credentials.yaml
               subPath: credentials.yaml
               readOnly: true
-          resources:
-            requests:
-              cpu: 10m
-              memory: 40Mi
-            limits:
-              cpu: 15m
-              memory: 64Mi
       volumes:
         - name: config
           secret:
